@@ -82,6 +82,7 @@
 | [寿喜烧](recipes/sukiyaki.md) | 平底锅，煮开后下乌冬面，最后涮牛肉 | [查看](https://xhslink.cn/o/44pD07lxzH2) |
 | [芹菜炒牛肉](recipes/celery-stir-fried-beef.md) | 炒锅，腌制半小时左右 | [查看](https://xhslink.cn/o/5Jt61QkXdgx) |
 | [番茄炒蛋](recipes/tomato-scrambled-eggs.md) | 平底锅，番茄小火加盖焖约 10 分钟 | [查看](https://xhslink.cn/o/1eVZWFHaEMC) |
+| [肉末茄子](recipes/minced-pork-eggplant.md) | 炒锅，茄子用 3 克油中小火加盖煎 3–4 分钟，回锅后最小火加盖炖 5 分钟 | [查看](https://xhslink.cn/o/8EeQNNRDvj6) |
 | [芹菜烧豆腐](recipes/celery-braised-tofu.md) | 炒锅，中火煎制，加水后滚煮约 1—2 分钟 | [查看](https://xhslink.cn/o/22N3N6JoDW2) |
 | [鸡肉豆角焖面](recipes/chicken-green-bean-braised-noodles.md) | 炒锅，中火焖 5 分钟，加面后小火焖 5 分钟，关火焖 1 分钟 | [查看](https://xhslink.cn/o/7XNN02qCLdq) |
 | [鸡肉炖豆角（配米饭）](recipes/chicken-braised-green-beans.md) | 炒锅，中火焖 5 分钟、小火焖 5 分钟，关火焖 1 分钟 | [查看](https://xhslink.cn/o/7XNN02qCLdq) |
@@ -145,6 +146,7 @@ home-food/
 │   ├── garlic-beef-mushrooms.md
 │   ├── sukiyaki.md
 │   ├── tomato-scrambled-eggs.md
+│   ├── minced-pork-eggplant.md
 │   ├── celery-braised-tofu.md
 │   ├── chicken-green-bean-braised-noodles.md
 │   ├── chicken-braised-green-beans.md
